@@ -181,7 +181,7 @@ const Home = () => {
               asChild 
               size="lg"
               variant="outline"
-              className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+              className="bg-transparent border-white text-white hover:bg-white hover:text-primary"
             >
               <Link to="/contact">
                 Get In Touch
